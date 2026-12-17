@@ -288,6 +288,19 @@ figure{margin:0}
 .demands ul{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}
 .demands li{font-weight:800;font-size:1.02rem;line-height:1.4;padding-left:26px;position:relative}
 .demands li::before{content:"—";position:absolute;left:0;font-weight:900}
+.insta-cta{margin-top:30px;border-top:1px dashed rgba(255,255,255,.55);padding-top:26px}
+.insta-cta h4{margin:0;font-size:clamp(1.5rem,4.5vw,2.2rem);line-height:1.1;font-weight:900;
+  text-transform:uppercase;letter-spacing:-.01em}
+.insta-cta p{margin:12px 0 0;color:#ffe9e5}
+.insta-btn{display:inline-flex;align-items:center;gap:10px;margin-top:20px;background:#fff;color:#c21f10;
+  text-decoration:none;font-weight:900;font-size:1.02rem;padding:14px 22px;min-height:52px;
+  border:2px solid #fff;transition:background .15s ease,color .15s ease}
+.insta-btn:hover{background:#0a0a0b;color:#fff;border-color:#0a0a0b}
+.insta-btn svg{flex:none}
+.insta-cta small{display:block;margin-top:12px;color:#ffd9d2;font-weight:700;font-size:.9rem}
+footer .footer-contact{margin-top:26px;border-top:1px solid var(--line);padding-top:22px}
+footer .footer-contact p{font-size:1rem;color:var(--ink)}
+footer .footer-contact a{font-weight:900}
 .dossier-sources{margin-top:40px;border-top:1px solid #2b2b2e;padding-top:26px;color:#9a9a94;font-size:.92rem}
 .dossier-sources h4{color:#fff;margin:0 0 12px;font-size:1rem;font-weight:900;text-transform:uppercase;letter-spacing:.08em}
 .dossier-sources ul{margin:0;padding-left:19px;display:grid;gap:6px}
@@ -357,6 +370,7 @@ footer a{overflow-wrap:anywhere}
     <a href="#voce">E você?</a>
     <a href="#agua">Falta de água</a>
     <a href="#dossie">Dossiê crítico</a>
+    <a href="#contato">Falar comigo no Instagram</a>
   </div>
 </nav>
 
@@ -816,6 +830,15 @@ footer a{overflow-wrap:anywhere}
         <li>Respeito por Cidade Nova, Pombal e Santo Antônio — como bairros, não como problema</li>
       </ul>
       <p>Até lá, que ninguém peça silêncio em nome da “imagem da cidade”. A imagem da cidade é esta: a que os dados mostram. E ela está feia porque a realidade está feia.</p>
+      <div class="insta-cta" id="contato">
+        <h4>Viveu isso na pele? Manda pra mim.</h4>
+        <p>Se a torneira secou na sua casa, se a rua alagou, se o poste apagou e nunca mais acendeu, se a vaga prometida nunca chegou: me manda mensagem no Instagram. Relato de quem mora aqui vale mais do que discurso de palanque — e é assim, juntando o que cada bairro vive, que o descaso perde o esconderijo.</p>
+        <a class="insta-btn" href="https://www.instagram.com/n1gu3m___/" target="_blank" rel="noopener" aria-label="Mandar mensagem para Daniel no Instagram, perfil arroba n1gu3m___">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.4" stroke="currentColor" stroke-width="2.2"/><circle cx="17.6" cy="6.4" r="1.5" fill="currentColor"/></svg>
+          @n1gu3m___ — mandar mensagem
+        </a>
+        <small>Toque no botão: abre meu perfil no Instagram. É só chamar no direct.</small>
+      </div>
     </div>
 
     <div class="dossier-sources">
@@ -856,6 +879,10 @@ footer a{overflow-wrap:anywhere}
     </ul>
     <p>Esta página foi montada a partir de uma análise sobre os pontos negativos de morar em Estância, Sergipe, voltada a quem é jovem e busca emprego, independência financeira, lazer e crescimento. Os números de cobertura de saneamento são de referência de 2024 porque não existe dado oficial de 2026 — a base nacional, o SINISA, chega com dois anos de atraso. Os fatos de 2025–2026 citados aqui (audiência com a Iguá e decreto de emergência hídrica) são acontecimentos recentes, não estatística de cobertura.</p>
     <p>Fotos: Igreja do Rosário (<a href="https://dicadeviagens.com.br/o-que-fazer-em-estancia/" target="_blank" rel="noopener">Dica de Viagens</a> e <a href="https://en.wikivoyage.org/wiki/Est%C3%A2ncia" target="_blank" rel="noopener">Wikivoyage</a>). As fotos do dossiê crítico estão creditadas na lista de fontes da própria seção.</p>
+    <div class="footer-contact">
+      <h3>Quer mandar mensagem?</h3>
+      <p>Me chama no Instagram: <a href="https://www.instagram.com/n1gu3m___/" target="_blank" rel="noopener">@n1gu3m___</a>. Se você mora em Estância e vive na pele o que esta página denuncia — falta de água, rua abandonada, vaga que não aparece —, seu relato é bem-vindo no direct.</p>
+    </div>
   </div>
 </footer>
 
